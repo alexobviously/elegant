@@ -1,6 +1,6 @@
 name: elegant
-description: A collection of utility functions and classes.
-version: 2.0.2
+description: A small collection of utility functions and classes, including a sealed Result type, iterable helpers, etc.
+version: 2.0.3
 repository: https://github.com/alexobviously/elegant
 
 environment:
